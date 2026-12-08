@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./banner.png" alt="Anime Cyberpunk Banner" width="100%" style="border-radius: 10px;">
+  <img src="./banner.png" alt="Anime banner" width="100%" style="border-radius: 10px;">
   
   <br><br>
 
-  # ⚡ Thúlio Bandeira
+  #  Thúlio Bandeira
   **Information Systems Undergraduate @ UFRPE | AI Engineering & WebSec**
 
   <p align="center">
