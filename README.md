@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="350" />
+  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="387" />
   
   <br><br>
 
@@ -67,22 +67,45 @@
 
 ### 📂 Top Projects & Research
 
-<div align="center">
-  <a href="https://github.com/thuliobandeira402/soc-triage-ai">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=thuliobandeira402&repo=soc-triage-ai&theme=tokyonight&show_owner=true" width="48%" />
-  </a>
-  <a href="https://github.com/thuliobandeira402/RAG-AGENTS-LAB">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=thuliobandeira402&repo=RAG-AGENTS-LAB&theme=tokyonight&show_owner=true" width="48%" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/thuliobandeira402/soc-triage-ai">
+        <b>🛡️ SOC Triage AI</b>
+      </a>
+      <br><br>
+      <sub>Full-stack L1 incident triage platform using FastAPI, React, and Groq AI to match security alerts with playbooks and enforce Pydantic anti-hallucination guardrails.</sub>
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>AppSec</code>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/thuliobandeira402/RAG-AGENTS-LAB">
+        <b>🧠 RAG-AGENTS-LAB</b>
+      </a>
+      <br><br>
+      <sub>Modular AI lab combining RAG, LangGraph Agentic-RAG evaluated with RAGAS, and Portuguese clinical NER (BERT + regex) with prompt-injection defenses.</sub>
+      <br><br>
+      <code>Python</code> <code>LangChain</code> <code>BERT</code> <code>RAGAS</code>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/thuliobandeira402/SEU-REPO-NASA">
+        <b>🌑 UrbanAstro (NASA Space Apps)</b>
+      </a>
+      <br><br>
+      <sub>Lunar south pole lighting & Earth-communication planner built with NASA LRO/LOLA DEM elevation data and Plotly. <b>Top 7 Overall in Recife 2026</b>.</sub>
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>Plotly</code> <code>NASA DEM</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📊 Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thuliobandeira402&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true&cache_seconds=1" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=thuliobandeira402&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true" width="48%" />
 </div>
 
 <br>
