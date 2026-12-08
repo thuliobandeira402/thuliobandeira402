@@ -31,7 +31,7 @@
 ### 🛠️ Tech Stack & Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,sqlite,tailwind,vite,bash,github,md,scikit&theme=dark" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=python,react,fastapi,linux,kali,sqlite,bash,github,md,scikit&theme=dark" alt="Skills" />
 </div>
 
 <br>
