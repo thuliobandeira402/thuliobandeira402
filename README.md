@@ -1,9 +1,9 @@
 <div align="center">
-  <div class="tenor-gif-embed" data-postid="9899981921810284356" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/berserk-gif-9899981921810284356">Berserk   GIF</a>from <a href="https://tenor.com/search/berserk-gifs">Berserk GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+  <img src="./banner.gif" alt="Berserk Banner" width="100%" style="border-radius: 10px;">
   
   <br><br>
 
-  #  Thúlio Bandeira
+  # Thúlio Bandeira
   **Information Systems Undergraduate @ UFRPE | Studying AI Engineering & WebSec**
 
   <p align="center">
@@ -22,7 +22,7 @@
 
 ### 👾 Current Operations
 - 🎓 **Studying:** Information Systems (UFRPE).
-- 🚀 **Building:** Autonomous AI agents, FullStack Projects.
+- 🚀 **Building:** Autonomous AI agents & full-stack applications.
 - 🛡️ **Hacking:** OffSec labs on PortSwigger, OverTheWire (Natas), and TryHackMe.
 - 🏆 **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
 
