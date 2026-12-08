@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Anime banner" width="100%" style="border-radius: 10px;">
+  <img src="./banner.jpg" alt="Anime banner" width="100%" style="border-radius: 10px;">
   
   <br><br>
 
