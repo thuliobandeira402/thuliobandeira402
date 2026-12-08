@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="380" />
-
+  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="220" />
+  
   <br><br>
 
   # Thúlio Bandeira
@@ -31,9 +31,7 @@
 ### 🛠️ Tech Stack & Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,linux,kali,sqlite,github,bash,md&theme=dark" alt="Skills" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=pytorch,scikit,docker,vscode,tailwind,figma,supabase&theme=dark" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,sqlite,tailwind,vite,bash,github,md,scikit&theme=dark" alt="Skills" />
 </div>
 
 <br>
@@ -44,10 +42,10 @@
 
 <div align="center">
   <a href="https://github.com/thuliobandeira402/soc-triage-ai">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=soc-triage-ai&theme=tokyonight&show_owner=true" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=soc-triage-ai&theme=tokyonight&show_owner=true&cache_seconds=1" width="48%" />
   </a>
   <a href="https://github.com/thuliobandeira402/RAG-AGENTS-LAB">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=RAG-AGENTS-LAB&theme=tokyonight&show_owner=true" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=RAG-AGENTS-LAB&theme=tokyonight&show_owner=true&cache_seconds=1" width="48%" />
   </a>
 </div>
 
@@ -56,8 +54,8 @@
 ### 📊 Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thuliobandeira402&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=thuliobandeira402&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true&cache_seconds=1" width="48%" />
 </div>
 
 <br>
