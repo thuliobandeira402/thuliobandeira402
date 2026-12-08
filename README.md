@@ -113,5 +113,5 @@
 <br>
 
 <div align="center">
-  <i>"Whatever happens, happens."</i> — Spike Spiegel
+  <i>"Whatever happens, happens."</i>
 </div>
