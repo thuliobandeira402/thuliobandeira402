@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.jpg" alt="Anime banner" width="100%" style="border-radius: 10px;">
+  <div class="tenor-gif-embed" data-postid="9899981921810284356" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/berserk-gif-9899981921810284356">Berserk   GIF</a>from <a href="https://tenor.com/search/berserk-gifs">Berserk GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
   
   <br><br>
 
