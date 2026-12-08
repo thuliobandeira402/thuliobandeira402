@@ -23,7 +23,7 @@
 ### 👾 Current Operations
 - 🎓 **Studying:** Information Systems (UFRPE).
 - 🚀 **Building:** Autonomous AI agents & full-stack applications.
-- 🛡️ **Hacking:** OffSec labs on PortSwigger, OverTheWire (Natas), and TryHackMe.
+- 🛡️ **Hacking:** OffSec labs on PortSwigger, OverTheWire (Bandit), and TryHackMe.
 - 🏆 **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
 
 ---
@@ -89,7 +89,7 @@
       <code>Python</code> <code>LangChain</code> <code>BERT</code> <code>RAGAS</code>
     </td>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/thuliobandeira402/SEU-REPO-NASA">
+      <a href="https://github.com/thuliobandeira402/Nasa-Space-Apps">
         <b>🌑 UrbanAstro (NASA Space Apps)</b>
       </a>
       <br><br>
@@ -113,5 +113,5 @@
 <br>
 
 <div align="center">
-  <i>"Whatever happens, happens."</i>
+  <i>"Whatever happens, happens."</i> — Spike Spiegel
 </div>
