@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="350" />
+  <img src="./banner.gif" alt="Berserk Banner" width="100%" height="387" />
   
   <br><br>
 
@@ -41,6 +41,8 @@
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" alt="Seaborn" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
 </p>
 
@@ -58,6 +60,7 @@
   <img src="https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Linux" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Ghidra-B30000?style=for-the-badge&logoColor=white" alt="Ghidra" />
   <img src="https://img.shields.io/badge/Hack_Assembly_&_Jack-1F2937?style=for-the-badge&logoColor=white" alt="Hack Assembly & Jack" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -104,8 +107,9 @@
 ### 📊 Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=thuliobandeira402&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true" width="55%" />
+  <br><br>
+  <img src="https://raw.githubusercontent.com/thuliobandeira402/thuliobandeira402/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
 
 <br>
