@@ -4,17 +4,16 @@
   <br><br>
 
   #  Thúlio Bandeira
-  **Information Systems Undergraduate @ UFRPE | AI Engineering & WebSec**
+  **Information Systems Undergraduate @ UFRPE | Studying AI Engineering & WebSec**
 
   <p align="center">
     Building intelligent agents, automating RAG pipelines, and breaking web apps. 
-    Currently co-founding <b>Stinger</b> (Incubatec UFRPE) and surviving <i>Trilha UFPE</i>.
   </p>
 
-  <a href="https://www.linkedin.com/in/seu-linkedin-aqui" target="_blank">
+  <a href="https://www.linkedin.com/in/th%C3%BAlio-bandeira-0467473b6/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:seu-email@gmail.com" target="_blank">
+  <a href="mailto:thuliobandeira402@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </div>
@@ -22,8 +21,8 @@
 <br>
 
 ### 👾 Current Operations
-- 🎓 **Studying:** Information Systems (UFRPE) & Stanford Machine Learning.
-- 🚀 **Building:** Stinger (predictive platform for venomous animal incidents) & autonomous AI agents.
+- 🎓 **Studying:** Information Systems (UFRPE).
+- 🚀 **Building:** Autonomous AI agents, FullStack Projects.
 - 🛡️ **Hacking:** OffSec labs on PortSwigger, OverTheWire (Natas), and TryHackMe.
 - 🏆 **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
 
