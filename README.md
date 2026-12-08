@@ -43,7 +43,6 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
 </p>
 
 **Backend, Web & Databases**
@@ -95,9 +94,9 @@
         <b>🌑 UrbanAstro (NASA Space Apps)</b>
       </a>
       <br><br>
-      <sub>Lunar south pole lighting & Earth-communication planner built with NASA LRO/LOLA DEM elevation data and Plotly. <b>Top 7 Overall in Recife 2026</b>.</sub>
+      <sub>Lunar south pole lighting & Earth-communication planner built with NASA LRO/LOLA DEM elevation data. <b>Top 7 Overall in Recife 2026</b>.</sub>
       <br><br>
-      <code>Python</code> <code>FastAPI</code> <code>Plotly</code> <code>NASA DEM</code>
+      <code>Python</code> <code>FastAPI</code> <code>NASA DEM</code>
     </td>
   </tr>
 </table>
