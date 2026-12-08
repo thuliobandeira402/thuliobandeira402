@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" alt="Berserk Banner" width="100%" style="border-radius: 10px;">
+  <img src="./banner.gif" alt="Berserk Banner" width="100%" />
   
   <br><br>
 
