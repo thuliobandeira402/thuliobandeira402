@@ -69,10 +69,10 @@
 
 <div align="center">
   <a href="https://github.com/thuliobandeira402/soc-triage-ai">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=soc-triage-ai&theme=tokyonight&show_owner=true&cache_seconds=1" width="48%" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=thuliobandeira402&repo=soc-triage-ai&theme=tokyonight&show_owner=true" width="48%" />
   </a>
   <a href="https://github.com/thuliobandeira402/RAG-AGENTS-LAB">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thuliobandeira402&repo=RAG-AGENTS-LAB&theme=tokyonight&show_owner=true&cache_seconds=1" width="48%" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=thuliobandeira402&repo=RAG-AGENTS-LAB&theme=tokyonight&show_owner=true" width="48%" />
   </a>
 </div>
 
