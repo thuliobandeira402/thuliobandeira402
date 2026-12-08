@@ -113,5 +113,5 @@
 <br>
 
 <div align="center">
-  <i>"In theory, there is no difference between theory and practice. But, in practice, there is."</i>
+  <i>"Whatever happens, happens."</i>
 </div>
