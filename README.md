@@ -4,7 +4,7 @@
   <br><br>
 
   # Thúlio Bandeira
-  **Information Systems Undergraduate @ UFRPE | Studying AI Engineering & WebSec**
+  **Information Systems Undergraduate @ UFRPE | Studying AI Engineering & CyberSecurity**
 
   <p align="center">
     Building intelligent agents, automating RAG pipelines, and breaking web apps. 
