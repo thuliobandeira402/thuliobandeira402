@@ -7,7 +7,7 @@
   **Information Systems Undergraduate @ UFRPE | Studying AI Engineering & CyberSecurity**
 
   <p align="center">
-    Building intelligent agents, automating RAG pipelines, and breaking web apps. 
+    Building intelligent agents, automating RAG pipelines, and breaking applications. 
   </p>
 
   <a href="https://www.linkedin.com/in/th%C3%BAlio-bandeira-0467473b6/" target="_blank">
