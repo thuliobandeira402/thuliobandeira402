@@ -24,7 +24,7 @@
 ### 👾 Current Operations
 - 🎓 **Studying:** Information Systems (UFRPE).
 - 🚀 **Building:** Autonomous AI agents & full-stack applications.
-- 🛡️ **Hacking:** OffSec labs on PortSwigger, OverTheWire (Bandit), and TryHackMe.
+- 🛡️ **Hacking:** OffSec labs on PortSwigger and OverTheWire (Bandit).
 - 🏆 **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
 
 ---
