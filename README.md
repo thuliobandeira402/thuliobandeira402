@@ -21,15 +21,15 @@
 
 <br>
 
-### 👾 Current Operations
-- 🎓 **Studying:** Information Systems (UFRPE).
-- 🚀 **Building:** Autonomous AI agents & full-stack applications.
-- 🛡️ **Hacking:** OffSec labs on PortSwigger and OverTheWire (Bandit).
-- 🏆 **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
+### Currently
+- **Studying:** Information Systems (UFRPE).
+- **Building:** Autonomous AI agents & full-stack applications.
+- **Hacking:** OffSec labs on PortSwigger and OverTheWire (Bandit).
+- **Milestones:** 7th Place Overall at NASA Space Apps Challenge Recife 2026 (Team UrbanAstro).
 
 ---
 
-### 🛠️ Tech Stack & Arsenal
+### Tech Stack
 
 **AI Engineering & Data**
 <p>
@@ -40,12 +40,14 @@
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
 
 **Backend, Web & Databases**
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
 
 **Security, Systems & Tools**
 <p>
@@ -56,13 +58,13 @@
 
 ---
 
-### 📂 Top Projects & Research
+### Projects
 
 <table>
   <tr>
     <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/thuliobandeira402/soc-triage-ai">
-        <b>🛡️ SOC Triage AI</b>
+        <b>SOC Triage AI</b>
       </a>
       <br><br>
       <sub>Full-stack L1 incident triage platform using FastAPI, React, and Groq AI to match security alerts with playbooks and enforce Pydantic anti-hallucination guardrails.</sub>
@@ -71,7 +73,7 @@
     </td>
     <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/thuliobandeira402/RAG-AGENTS-LAB">
-        <b>🧠 RAG-AGENTS-LAB</b>
+        <b>RAG-AGENTS-LAB</b>
       </a>
       <br><br>
       <sub>Modular AI lab combining RAG, LangGraph Agentic-RAG evaluated with RAGAS, and Portuguese clinical NER (BERT + regex) with prompt-injection defenses.</sub>
@@ -80,7 +82,7 @@
     </td>
     <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/thuliobandeira402/Nasa-Space-Apps">
-        <b>🌑 UrbanAstro (NASA Space Apps)</b>
+        <b>UrbanAstro (NASA Space Apps)</b>
       </a>
       <br><br>
       <sub>Lunar south pole lighting & Earth-communication planner built with NASA LRO/LOLA DEM elevation data. <b>Top 7 Overall in Recife 2026</b>.</sub>
@@ -92,7 +94,7 @@
 
 ---
 
-### 📊 Telemetry
+### GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=thuliobandeira402&theme=tokyonight&hide_border=true" width="55%" />
